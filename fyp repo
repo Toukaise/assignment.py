@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main ()
+{
+	printf("My name is Jonathan Fernandez\n");
+	printf("I like C\n");
+	
+	return 0;
+}
